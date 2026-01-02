@@ -1,7 +1,7 @@
 git init
 git add .
 
-# my git commit 1st edit
+# my git commit 1st edit done 
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/modina-khusbu-priya553/my-git.git
